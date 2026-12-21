@@ -28,10 +28,11 @@ export const projects = [
   {
     id: 'algoquest',
     title: 'AlgoQuest',
-    status: 'In progress',
+    status: 'Playable demo',
     description:
-      'A gamified web app for learning the algorithm patterns used in coding interviews. Players explain their approach in words, and an AI grades the explanation against a teacher-written answer key; optional Java code runs in a sandbox. Levels from Big-O basics through recursion are playable, with more in development.',
+      'A gamified learning app with 86 levels across Algorithms, System Design, Java OOP, and Design Patterns. Learners practice with animated walkthroughs and quizzes, then get AI feedback on their written reasoning in the Algorithms track.',
     tags: ['React', 'TypeScript', 'Spring Boot', 'PostgreSQL', 'Gemini API'],
+    demoUrl: 'https://algoquest-murex.vercel.app/',
     githubUrl: 'https://github.com/lamkhai0604/algoquest',
   },
 ];
