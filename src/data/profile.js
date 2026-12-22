@@ -6,16 +6,6 @@ export const links = {
 
 export const projects = [
   {
-    id: 'finding-house',
-    title: 'Finding House',
-    description:
-      'A room-rental and roommate-finding platform for Seattle. Landlords post and manage listings; renters browse, filter and save favorites, and can describe what they want in plain English for the AI search to turn into filters.',
-    img: '/projects/finding-house.jpg',
-    tags: ['React', 'TypeScript', 'Spring Boot', 'PostgreSQL', 'LLM'],
-    demoUrl: 'https://finding-house.vercel.app',
-    githubUrl: 'https://github.com/lamkhai0604/finding-house',
-  },
-  {
     id: 'commerceflow',
     title: 'CommerceFlow',
     description:

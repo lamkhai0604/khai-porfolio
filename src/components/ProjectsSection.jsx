@@ -25,7 +25,11 @@ export const ProjectsSection = () => {
           Full-stack applications built end to end, from requirements and
           design to tests and deployment.
         </p>
-        <div className="mx-auto grid max-w-5xl grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <div
+          className={`mx-auto grid max-w-5xl grid-cols-1 gap-8 md:grid-cols-2 ${
+            projects.length >= 3 ? 'lg:grid-cols-3' : ''
+          }`}
+        >
           {projects.map((project) => (
             <article
               key={project.id}
